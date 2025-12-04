@@ -1,0 +1,172 @@
+.left-div{
+    font-size: 22px;
+    background-color:  rgba(1, 1, 165, 0.63);
+    color: white;
+    height: 70vh;
+    width:400px;
+    padding-left: 30px;
+}
+
+.body{
+    gap:25px; 
+}
+
+.main-div1{
+    padding-left: 20px;
+    width: 160%; 
+    height: 60vh;
+    display: flex;
+} 
+table{
+    margin-top: 10px;
+    border: 2px solid gray;
+    width: 900px;
+    gap: 35px;
+    padding: 15px;
+    
+}
+.dashboard-div{ 
+    margin-left: 20px;
+   
+   
+}
+.dashboard-div1{
+    display: flex;
+    justify-content: space-evenly;
+    justify-self: stretch;
+    gap: 20px; 
+    padding-right: 100px;
+    width: 990px;
+    position: relative;
+    left: -60px; 
+    margin-left: 10px;
+    
+}
+
+
+.edit{
+    background-color: yellow;
+    padding-left: 20px;
+    position: relative;
+     right: -50px; 
+}
+.dashboard-div2{
+    background-color: blue;
+    color: white;
+    height: 80px;
+    width: 170px;
+    border-radius: 7px;
+    padding-left: 20px; 
+} 
+.dashboard-div3{
+    background-color: green;
+    color: white;
+    height: 80px;
+    width: 170px;
+    border-radius: 7px;
+    padding-left: 20px;
+} 
+.dashboard-div4{
+    background-color: rgb(241, 157, 0);
+    color: white;
+    height: 80px;
+    width: 170px;
+    border-radius: 7px;
+    padding-left: 20px;
+} 
+.dashboard-div5{
+    background-color:red;
+    color: white;
+    height: 80px;
+    width: 170px;
+    border-radius: 7px;
+    padding-left: 20px;
+} 
+.dashboard-div-p1{
+    position: relative;
+    right: -10px;
+    font-size:20px;
+}
+.main-div2{
+    position: relative;
+    bottom: -115px;
+    left: -1080px;
+   
+}
+.big2-div{
+margin-left: -2px;
+}
+.table th{
+    padding: 10px 10px;
+}
+.table tr{
+    border: 2px solid gray;
+    margin-left: 18px;
+    gap: 200px;
+    padding-right:100px ;
+    padding-right: 30px;
+}
+
+.table td{
+    border: 2px solid gray;
+    margin: 35px;
+    padding: 10px 10px;
+    gap: 200px;
+
+    
+}
+.table th{
+    background-color: blue;
+}
+.left1{
+    position: relative;
+    left: -13px;
+    top: -4px;
+ 
+}
+.left2{
+      position: relative;
+    left: -8px;
+    top: -4px;
+ 
+}
+
+.left3{
+    position: relative;
+     left: -4px;
+    top: -4px;
+}
+
+.left4{
+    position: relative;
+     left: 2px;
+    top: -4px;
+}
+.left5{
+    position: relative;
+     left: 8px;
+    top: -4px;
+}
+
+.main-div2-h3{
+    font-size: 25px;
+    position: relative;
+    left: -20px;
+    padding-top: 20px;
+}
+
+.main-div2-btn{
+    background-color: rgb(7, 175, 7);
+    color:white;
+    border-radius:5px;
+    padding: 10px;
+    position: relative;
+    left: -20px;
+}
+.delete{
+    background-color: brown;
+    padding-left: 20px;
+    position: relative;
+    right: -50px;
+    margin-left: 10px;
+} 
